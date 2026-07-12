@@ -17,5 +17,21 @@
     }
   ],
   "obsidian-advanced-slides:reload-advanced-slides-preview": [],
-  "obsidian-advanced-slides:open-advanced-slides-preview": []
+  "obsidian-advanced-slides:open-advanced-slides-preview": [],
+  "app:toggle-left-sidebar": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "["
+    }
+  ],
+  "app:toggle-right-sidebar": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "]"
+    }
+  ]
 }
